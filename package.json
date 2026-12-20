@@ -1,0 +1,20 @@
+{
+  "name": "document-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blockchain document verifier: Solidity contract (Hardhat) + React frontend",
+  "engines": { "node": ">=22.10.0" },
+  "scripts": {
+    "install:all": "npm --prefix contracts-backend ci && npm --prefix frontend ci",
+    "node": "npm --prefix contracts-backend run node",
+    "compile": "npm --prefix contracts-backend run compile",
+    "deploy:local": "npm --prefix contracts-backend run deploy:local",
+    "deploy:sepolia": "npm --prefix contracts-backend run deploy:sepolia",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "test:contracts": "npm --prefix contracts-backend test",
+    "test:frontend": "npm --prefix frontend test",
+    "test": "npm run test:contracts && npm run test:frontend"
+  }
+}

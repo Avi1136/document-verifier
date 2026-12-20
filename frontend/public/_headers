@@ -1,0 +1,7 @@
+# Baseline security headers (honoured by Netlify and Cloudflare Pages; copy to your host's config otherwise).
+# A Content-Security-Policy is deliberately not included: its connect-src must list YOUR RPC / IPFS URLs.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
